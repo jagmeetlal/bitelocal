@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BiteLocal — Find the dish. Know the value. A dish-first food discovery web app for Toronto." />
+  <title>BiteLocal — Find the dish. Know the value.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" data-nav="explore" aria-label="BiteLocal home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">
+          <strong>BiteLocal</strong>
+          <small>Find the dish. Know the value.</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <button type="button" data-nav="explore">Explore</button>
+        <button type="button" data-nav="search">Search</button>
+        <button type="button" data-nav="saved">Saved <span id="savedCount" class="pill">0</span></button>
+        <button type="button" data-nav="profile">Profile</button>
+      </nav>
+
+      <div class="role-switcher" role="group" aria-label="Switch role">
+        <button type="button" data-role="customer" class="role-btn is-active">Customer</button>
+        <button type="button" data-role="partner" class="role-btn">Partner</button>
+        <button type="button" data-role="admin" class="role-btn">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="app" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>BiteLocal</strong> · Toronto, Canada · Demo seed data — dishes and restaurants shown are sample listings.</p>
+      <p>Built by Jagmeet Lal · <a href="https://github.com/jagmeetlal" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/imjagmeetlal/" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
