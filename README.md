@@ -6,7 +6,7 @@
 
 BiteLocal is a dish-first food discovery web app for Toronto. Instead of starting from a restaurant, you start from the craving — the best shawarma, ramen or tacos near you — and compare the dish, its CAD price and its Taste / Portion / Value scores before you go.
 
-> 📸 **Screenshot:** add a screenshot of the Explore screen here after publishing (for example `docs/screenshot.png`). No screenshot is included yet.
+![BiteLocal Explore screen](docs/screenshot.png)
 
 ## Features
 
